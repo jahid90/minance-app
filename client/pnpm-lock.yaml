@@ -12,7 +12,7 @@ specifiers:
   '@types/react-router-dom': 5.3.3
   '@typescript-eslint/typescript-estree': 5.57.0
   axios: 1.23.0
-  jwt-decode: 3.1.2
+  jwt-decode: 4.0.0
   moment: 2.31.0
   prettier: 2.8.8
   react: 18.2.0
@@ -25,7 +25,7 @@ specifiers:
 
 dependencies:
   axios: 1.23.0
-  jwt-decode: 3.1.2
+  jwt-decode: 4.0.0
   moment: 2.31.0
   react: 18.2.0
   react-dom: 18.2.0_react@18.2.0
@@ -7564,8 +7564,9 @@ packages:
       object.assign: 4.1.4
     dev: true
 
-  /jwt-decode/3.1.2:
-    resolution: {integrity: sha512-UfpWE/VZn0iP50d8cz9NrZLM9lSWhcJ+0Gt/nm4by88UL+J1SiKN8/5dkjMmbEzwL2CAe+67GsegCbIKtbp75A==}
+  /jwt-decode/4.0.0:
+    resolution: {integrity: sha512-+KJGIyHgkGuIq3IEBNftfhW/LfWhXUIY6OmyVWjliu5KH1y0fw7VQ8YndE2O4qZdMSd9SqbnC8GOcZEy0Om7sA==}
+    engines: {node: '>=18'}
     dev: false
 
   /keyboard-key/1.1.0:
